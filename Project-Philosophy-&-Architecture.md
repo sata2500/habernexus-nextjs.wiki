@@ -12,7 +12,7 @@ The primary goal of HaberNexus is to create a fully automated, high-performance 
 | **Ownership** | All data (database, media files) is stored locally on the user's server. No reliance on third-party databases or storage services. |
 | **Automation** | The entire content pipeline, from RSS fetching to AI-powered content generation and publishing, is designed to be 100% automated. |
 | **Performance** | Leverage modern web technologies (Next.js, Server-Side Rendering) to ensure a fast and responsive user experience. |
-| **Maintainability** | A clean codebase, comprehensive documentation, and a structured development process (especially for AI agents) are prioritized. |
+| **Maintainability** | A clean codebase and comprehensive documentation are prioritized. Maintainability is enforced through a strict, 8-phase development framework for AI agents, detailed in the `docs/ai-agents/` directory, ensuring a structured and traceable process. |
 
 ## 🏗️ Architectural Overview: The Self-Hosted Monolith
 
@@ -40,7 +40,7 @@ HaberNexus is designed as a **self-hosted, monolithic application** built with N
 | **Background Jobs** | [`node-cron`](https://www.npmjs.com/package/node-cron) | A lightweight, pure-JavaScript job scheduler that runs within the Next.js process. Avoids the need for external services like Redis and Celery. |
 | **Deployment** | [PM2](https://pm2.keymetrics.io/) | A production-grade process manager for Node.js applications. Ensures the app stays online, restarts on crashes, and handles logs. |
 | **AI Integration** | [Google Gemini API](https://ai.google.dev/) | Provides powerful models for content analysis, generation, and image creation. |
-| **Authentication** | [NextAuth.js](https://next-auth.js.org/) | A complete open-source authentication solution for Next.js applications, making Google OAuth integration straightforward. |
+| **Authentication** | [Auth.js (NextAuth.js v5)](https://authjs.dev/) | A complete open-source authentication solution for Next.js applications, making Google OAuth integration straightforward. |
 
 ## 🔄 Data & Process Flow
 
